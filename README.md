@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Coy Discover
 
-## Getting Started
+A mobile-first anonymous crush discovery and
+mutual matching application built as part of
+the Coy SDE Intern assignment.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Tinder-style swipe discovery
+- Like and Pass functionality
+- Mutual matching system
+- Match notification popup
+- Matches dashboard
+- Persistent swipe history
+- Responsive mobile-first UI
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Node.js
+- MongoDB
+- Mongoose
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Backend APIs
 
-## Learn More
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/feed | Fetch profiles |
+| POST | /api/swipe | Like or Pass |
+| GET | /api/matches | Fetch mutual matches |
 
-To learn more about Next.js, take a look at the following resources:
+## Local Setup
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Clone the repository.
+2. Install dependencies:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   npm install
 
-## Deploy on Vercel
+3. Create `.env.local`:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   MONGODB_URI=mongodb://shubham:shubham@shubhcluster-shard-00-00.qcpc6.mongodb.net:27017,shubhcluster-shard-00-01.qcpc6.mongodb.net:27017,shubhcluster-shard-00-02.qcpc6.mongodb.net:27017/coy?ssl=true&replicaSet=atlas-4wo45v-shard-0&authSource=admin
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Seed mock profiles:
+
+   npm run db:seed
+
+5. Start development server:
+
+   npm run dev
+
+## Environment Variables
+
+MONGODB_URI
+
+## Author
+
+Shubham Mandal
